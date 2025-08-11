@@ -1,0 +1,5 @@
+.venv/
+glove/
+tuner_glove/
+emoji_sentiment_test.csv
+glove.6B.zip

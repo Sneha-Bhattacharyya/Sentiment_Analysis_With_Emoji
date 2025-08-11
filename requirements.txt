@@ -1,0 +1,10 @@
+tensorflow 
+keras-tuner 
+sentence-transformers 
+numpy 
+pandas 
+scikit-learn 
+matplotlib 
+seaborn
+datasets
+emoji
